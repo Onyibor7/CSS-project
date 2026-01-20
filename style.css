@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#top{background-color: black;}
+header{
+    width: 100%;
+    display: flex;
+}
+#top nav{
+    display: flex;
+    background-color: red;
+    width: 100%;
+    gap: 60px;
+    padding: 12px 0 12px 150px;
+}
+#top header nav a{
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+color: white;
+width: auto;
+}
+main{
+    display: flex;
+    justify-items: baseline;
+}
+video{
+    width: 50%;
+    height: 50%;
+    margin: 20px 50px;
+}
+h2{text-align: center;
+color: red;
+}
+.about, .work, .resume, .contact{
+    display: flex;
+    margin: 20px;
+    background-color: dimgrey;
+    padding-bottom: 50px;
+    display: block;
+}
+p{font-family: Arial, Helvetica, sans-serif;
+text-align: center;
+}
+#newsletter{
+    padding: 10px;
+    color: antiquewhite;
+    margin-right: 50px;
+}
+form.registration{
+    background-color: rgb(156, 36, 36);
+    text-align: left;
+}
+input{
+    width: auto;      
+}
+button{
+    border-radius: 10px;
+}
+button:hover{
+    color: aqua;
+}
+a:last-child{
+    text-decoration: none;
+    text-align: center;
+}
